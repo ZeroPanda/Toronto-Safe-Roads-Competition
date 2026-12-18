@@ -1,0 +1,19 @@
+{
+  "_captured_at": "2026-12-18T06:26:43.755251Z",
+  "_captured_run_id": "r_c03a718b0ece4474afb9514d8430b662",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: The data set WORK.KSI has 45 observations and 9 variables.",
+    "NOTE: The data set WORK.KSI has 5 observations and 9 variables.",
+    "NOTE: PROCEDURE SGPLOT used (Total process time):"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

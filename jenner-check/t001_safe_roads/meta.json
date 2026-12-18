@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_safe_roads",
+  "source_file": "Safe_Roads.sas",
+  "source_blob_sha": "46a91067d20316d1898dabd3ad1cd8aceafba1f8",
+  "source_commit": "5f383177d6fe8ca64e74ed1830ff211cd83e8a45",
+  "notes": "Lines 5-97 of Safe_Roads.sas unmodified (age, involvement, visibility, road-condition, vehicle-type and location charts); PROC IMPORT of the local KSI.csv replaced by 45 inline sample rows with the same column names. The SQL/SGMAP map section is not included."
+}
